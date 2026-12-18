@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.easy.animekiller",
+      "sha256_cert_fingerprints": [
+        "4C:44:EE:C3:03:F8:CD:96:53:01:24:66:CE:CB:F5:22:8B:6D:B2:BD:C3:67:41:B2:A8:B0:B4:5E:33:EC:79:D5"
+      ]
+    }
+  }
+]
